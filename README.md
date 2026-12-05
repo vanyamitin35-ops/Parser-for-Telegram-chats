@@ -21,7 +21,7 @@
 
 1. **Скачайте репозиторий** или склонируйте его:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/vanyamitin35-ops/Parser-for-Telegram-chats.git
    cd tg-chat-parser
    ```
 
